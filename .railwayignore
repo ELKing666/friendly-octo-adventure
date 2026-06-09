@@ -1,0 +1,16 @@
+.git
+.github
+.wrangler
+.nitro
+.output
+.tanstack
+.vinxi
+dist
+dist-ssr
+node_modules
+logs
+*.log
+.env
+.env.*
+!.env.example
+*.local
